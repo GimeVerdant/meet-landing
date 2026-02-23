@@ -1,0 +1,100 @@
+
+:root {
+  /* Colors */
+  --color-cyan-600: #4D96A9;
+  --color-cyan-300: #8FE3F9;
+  --color-purple-600: #855FB1;
+  --color-purple-300: #D9B8FF;
+  --color-slate-900: #28283D;
+  --color-slate-600: #87879D;
+  --color-slate-300: #D1D1DF;
+  --color-white: #FAFAFA;
+
+  /* Typography */
+  --font-family: 'Red Hat Display', sans-serif;
+  --font-weight-black: 900;
+  --font-weight-medium: 500;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex ;
+  justify-content: center;
+}
+
+main {
+    font-family:var(--font-family);
+    min-width:23.4rem;
+    max-width: 90rem;
+     min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+main > * + * {
+  margin-top: 2rem;
+}
+
+.hero {
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 2;
+  
+}
+
+.hero__image--left {
+    grid-column: 1 / 2;
+      grid-row: 1;
+    
+  
+}
+
+.hero__image--right {
+  grid-column: 3 / 4;
+      grid-row: 1;
+       
+}
+
+.hero__content {
+grid-column: 2/ 3;
+      grid-row: 2;
+
+}
+.divider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* The vertical line — uses a pseudo-element on the circle */
+.divider__number::before {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 84px;
+  background-color: #87879D; /* or whatever your border color is */
+  opacity: 0.25;
+  margin: 0 auto 0;
+}
+
+.divider__number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid #87879D;
+  color: #87879D;
+  font-size: 1rem;
+  letter-spacing: 0.25em;
+}
